@@ -54,7 +54,7 @@ This will open the app in your default browser at `http://localhost:8501`.
 ## ⚙️ Core Architecture
 
 The codebase contains:
-- `HW4.py`: The simulation engine containing `run_experiment(n=1000)` which fits the model and returns the fitted estimator, datasets, outliers, and plot figure.
+- `hw4.py`: The simulation engine containing `run_experiment(n=1000)` which fits the model and returns the fitted estimator, datasets, outliers, and plot figure.
 - `app.py`: Streamlit-based web interface which links the slider states to the engine.
 - `requirements.txt`: Package dependency list.
 - `.gitignore`: Excludes Python cache and generated plotting assets.

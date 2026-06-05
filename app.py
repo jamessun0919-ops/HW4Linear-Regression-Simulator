@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
-from HW4 import run_experiment
+from hw4 import run_experiment
 
 # 1. 設定 Streamlit 頁面
 st.set_page_config(
